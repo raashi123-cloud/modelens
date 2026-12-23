@@ -522,7 +522,7 @@ function Analyze() {
       try {
         const response =
           await fetch(
-            "http://localhost:3001/api/analyze-workload",
+            `${import.meta.env.VITE_API_URL}/api/analyze-workload`,
             {
               method: "POST",
 
