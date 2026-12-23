@@ -47,7 +47,7 @@ const supabase = createClient(
 
 const app = express();
 
-const PORT = 3001;
+const PORT = Number(process.env.PORT) || 3001;
 
 const FRONTEND_URL =
   process.env.FRONTEND_URL ||
