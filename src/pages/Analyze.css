@@ -1,0 +1,412 @@
+.analyze-page {
+  min-height: calc(100vh - 80px);
+
+  padding: 100px 60px 120px;
+
+  background:
+    radial-gradient(
+      circle at 70% 20%,
+      rgba(139, 108, 255, 0.08),
+      transparent 35%
+    ),
+    #0b0a12;
+}
+
+/* =========================
+   INTRO
+========================= */
+
+.analyze-intro {
+  max-width: 760px;
+  margin: 0 auto;
+
+  text-align: center;
+}
+
+.analyze-label {
+  margin-bottom: 22px;
+
+  color: #8b6cff;
+
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.analyze-intro h1 {
+  margin: 0;
+
+  color: #f5f5f5;
+
+  font-size: clamp(44px, 6vw, 72px);
+  line-height: 1;
+  letter-spacing: -3px;
+}
+
+.analyze-intro h1 span {
+  color: #8b6cff;
+}
+
+.analyze-description {
+  max-width: 620px;
+  margin: 26px auto 0;
+
+  color: #a6a6ae;
+
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* =========================
+   INTAKE CARD
+========================= */
+
+.intake-card {
+  max-width: 900px;
+
+  margin: 60px auto 0;
+  padding: 32px;
+
+  border: 1px solid #30303a;
+  border-radius: 20px;
+
+  background: rgba(18, 16, 27, 0.8);
+
+  box-shadow:
+    0 25px 80px rgba(0, 0, 0, 0.3),
+    0 0 50px rgba(139, 108, 255, 0.04);
+
+  backdrop-filter: blur(16px);
+}
+
+.intake-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  margin-bottom: 24px;
+}
+
+.intake-header h2 {
+  margin: 0 0 8px;
+
+  color: #f5f5f5;
+
+  font-size: 20px;
+}
+
+.intake-header p {
+  margin: 0;
+
+  color: #7f7f89;
+
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.ai-badge {
+  flex-shrink: 0;
+
+  padding: 7px 10px;
+
+  border: 1px solid rgba(139, 108, 255, 0.3);
+  border-radius: 6px;
+
+  background: rgba(139, 108, 255, 0.08);
+
+  color: #8b6cff;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   TEXTAREA
+========================= */
+
+.workload-input {
+  width: 100%;
+  min-height: 220px;
+
+  padding: 20px;
+
+  resize: vertical;
+
+  border: 1px solid #30303a;
+  border-radius: 12px;
+
+  outline: none;
+
+  background: #0d0c14;
+  color: #f5f5f5;
+
+  font-family: inherit;
+  font-size: 15px;
+  line-height: 1.7;
+
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.workload-input::placeholder {
+  color: #555560;
+}
+
+.workload-input:focus {
+  border-color: #8b6cff;
+
+  box-shadow: 0 0 0 3px rgba(139, 108, 255, 0.08);
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.intake-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  margin-top: 18px;
+}
+
+.intake-footer > span {
+  color: #6f6f79;
+
+  font-size: 12px;
+}
+
+.analyze-btn {
+  padding: 12px 18px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #8b6cff;
+  color: #0b0a12;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
+}
+
+.analyze-btn:hover {
+  background: #9b82ff;
+  transform: translateY(-2px);
+}
+
+.analyze-btn span {
+  margin-left: 7px;
+}
+
+/* =========================
+   MANUAL OPTION
+========================= */
+
+/* =========================
+   MANUAL ENTRY
+========================= */
+
+.manual-divider {
+  max-width: 900px;
+
+  margin: 38px auto 24px;
+
+  display: flex;
+  align-items: center;
+  gap: 18px;
+
+  color: #555560;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.manual-divider::before,
+.manual-divider::after {
+  content: "";
+
+  flex: 1;
+
+  height: 1px;
+
+  background: #25242d;
+}
+
+.manual-card {
+  max-width: 900px;
+
+  margin: 0 auto;
+
+  padding: 24px 28px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 30px;
+
+  border: 1px solid #30303a;
+  border-radius: 14px;
+
+  background: rgba(18, 16, 27, 0.55);
+
+  transition:
+    border-color 0.2s ease,
+    background 0.2s ease;
+}
+
+.manual-card:hover {
+  border-color: #4a4855;
+  background: rgba(24, 21, 36, 0.75);
+}
+
+.manual-content {
+  max-width: 600px;
+}
+
+.manual-label {
+  margin: 0 0 8px;
+
+  color: #8b6cff;
+
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.manual-content h3 {
+  margin: 0 0 6px;
+
+  color: #f5f5f5;
+
+  font-size: 17px;
+}
+
+.manual-content p {
+  margin: 0;
+
+  color: #7f7f89;
+
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.manual-btn {
+  flex-shrink: 0;
+
+  padding: 11px 17px;
+
+  border: 1px solid #5f5f68;
+  border-radius: 8px;
+
+  background: transparent;
+
+  color: #f5f5f5;
+
+  font-size: 13px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    color 0.2s ease;
+}
+
+.manual-btn:hover {
+  border-color: #8b6cff;
+  background: rgba(139, 108, 255, 0.1);
+  color: #a997ff;
+}
+
+.analyze-action {
+  display: flex;
+  justify-content: flex-end;
+  max-width: 1100px;
+  margin: 30px auto 80px;
+}
+
+.analyze-results-btn {
+  padding: 14px 24px;
+  border: 1px solid rgba(139, 108, 255, 0.45);
+  border-radius: 9px;
+  background: #8b6cff;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.analyze-results-btn span {
+  margin-left: 8px;
+  font-size: 16px;
+}
+
+.analyze-results-btn:hover {
+  background: #987cff;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 25px rgba(139, 108, 255, 0.18);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 700px) {
+  .analyze-page {
+    padding: 70px 20px 90px;
+  }
+
+  .analyze-intro h1 {
+    letter-spacing: -2px;
+  }
+
+  .intake-card {
+    padding: 22px;
+  }
+
+  .intake-header {
+    flex-direction: column;
+  }
+
+  .intake-footer {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .analyze-btn {
+    width: 100%;
+  }
+
+  .manual-option {
+    flex-direction: column;
+  }
+
+   .manual-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .manual-btn {
+    width: 100%;
+  }
+
+}
